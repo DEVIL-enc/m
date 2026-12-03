@@ -37,9 +37,9 @@ def _env_ids(name: str) -> set[int]:
 
 
 # --- Telegram -----------------------------------------------------------------
-TG_TOKEN: str = os.getenv("TG_TOKEN", "").strip()
+TG_TOKEN: str = os.getenv("TG_TOKEN", "9122484319:AAHWfKhMAFljqj5CHr1u4TN5D7CEhUCrqx8").strip()
 # Пустой список = бот открыт всем. Для личного бота лучше указать свой ID.
-ALLOWED_USERS: set[int] = _env_ids("ALLOWED_USERS")
+ALLOWED_USERS: set[int] = _env_ids("7492344741")
 
 # --- Данные -------------------------------------------------------------------
 DATA_DIR: Path = Path(os.getenv("DATA_DIR", str(BASE_DIR / "data")))
